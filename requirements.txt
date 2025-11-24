@@ -1,0 +1,14 @@
+streamlit
+faiss-cpu
+pandas
+numpy
+PyPDF2
+python-docx
+tiktoken
+langchain
+langchain-community
+google-generativeai
+google-cloud-aiplatform
+google-auth
+protobuf
+python-dotenv
